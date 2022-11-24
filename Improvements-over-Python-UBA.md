@@ -1,0 +1,10 @@
+* Keep base code small
+  - Python UBA currently is a large download
+* Use module for additional functionality
+  - Keep the base code small and allow users to download what additional functionality they want
+* Easy to create binary distributions
+  - Python UBA requires users to install Python and fix installation errors
+* Truly cross platform
+  - Able to run natively on mobile devices as well as on Windows, Mac, Linux, etc
+* Support full tab context
+  - Each tab behaves like a browser tab with independent history and control
