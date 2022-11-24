@@ -6,5 +6,5 @@
   - Python UBA requires users to install Python and fix installation errors
 * Truly cross platform
   - Able to run natively on mobile devices as well as on Windows, Mac, Linux, etc
-* Support full tab context
-  - Each tab behaves like a browser tab with independent history and control
+* Support full tab (window) context
+  - Each tab/window behaves like a browser tab/window with independent history and control
