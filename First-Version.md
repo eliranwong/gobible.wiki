@@ -5,7 +5,7 @@
     Display available bibles and current selection<br>
     current selection changes when users load a different bible<br>
     selection changes back to "NET" on restart<br>
-    current selection is used when users enters an empty string or invalid text<br>
+    current selection is used when users enters an empty or invalid string<br>
     will explore saving bible selection in config settings later<br>
 * Accepts input of single or multiple bible references<br>
     if single reference is entered, verses of the same chapter are displayed<br>
