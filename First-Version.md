@@ -1,5 +1,6 @@
-version 0.01
-1st release - support bible reading and searches<br>
+# version 0.01
+1st release - support bible reading and searches
+
 * Allows users to select a bible to read<br>
     Display available bibles and current selection<br>
     current selection changes when users load a different bible<br>
