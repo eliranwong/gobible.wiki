@@ -10,5 +10,7 @@
   - Each tab/window behaves like a browser tab/window with independent history and control
 
 ## Wishlist
+* Simple binary version
+  - Ideally just one binary file
 * Sync config across all personal devices
   - Personal config would affect all your devices.  Change something on one of your computers and it would also apply to another computer.  
