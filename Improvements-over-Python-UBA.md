@@ -8,3 +8,7 @@
   - Able to run natively on mobile devices as well as on Windows, Mac, Linux, etc
 * Support full tab (window) context
   - Each tab/window behaves like a browser tab/window with independent history and control
+
+## Wishlist
+* Sync config across all personal devices
+  - Personal config would affect all your devices.  Change something on one of your computers and it would also apply to another computer.  
